@@ -2,7 +2,7 @@
 
 **Can Frontier LLMs Edit What They Rebuild?**
 
-[Homepage](https://mrakas.github.io/reelcode) · Paper (arXiv, coming soon) · [Dataset on Hugging Face](https://huggingface.co/datasets/marcuskwan/ReelCodeBench) · [Leaderboard](https://mrakas.github.io/reelcode/#leaderboard)
+[Homepage](https://mrakas.github.io/reelcode) · [Paper (arXiv)](https://arxiv.org/abs/2611.36565) · [Dataset on Hugging Face](https://huggingface.co/datasets/marcuskwan/ReelCodeBench) · [Leaderboard](https://mrakas.github.io/reelcode/#leaderboard)
 
 ReelCodeBench tests whether a model can rebuild a motion-graphics video as code from pixels alone, and then edit its own program on request.
 
@@ -51,7 +51,11 @@ The live leaderboard is on the [homepage](https://mrakas.github.io/reelcode/#lea
   title   = {ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?},
   author  = {Kwan, Hohin and Li, Hongyu and Yu, Hao and Tsai, Chi Hsu and
              Yang, Pei and Chen, Houyuan and Liu, Si and Rao, Anyi},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
-  year    = {2026}
+  journal = {arXiv preprint arXiv:2611.36565},
+  eprint  = {2611.36565},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2611.36565}
 }
 ```
