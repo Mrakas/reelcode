@@ -2,7 +2,7 @@
 
 **Can Frontier LLMs Edit What They Rebuild?**
 
-[Homepage](https://mrakas.github.io/reelcode) · [Paper (arXiv)](https://arxiv.org/abs/2611.36565) · [Dataset on Hugging Face](https://huggingface.co/datasets/marcuskwan/ReelCodeBench) · [Leaderboard](https://mrakas.github.io/reelcode/#leaderboard)
+[Homepage](https://mrakas.github.io/reelcode) · [Paper (arXiv)](https://arxiv.org/abs/2611.36565) · [Dataset on Hugging Face](https://huggingface.co/datasets/marcuskwan/ReelCodeBench) · [HF paper page](https://huggingface.co/papers/2611.36565) · [Leaderboard](https://mrakas.github.io/reelcode/#leaderboard)
 
 ReelCodeBench tests whether a model can rebuild a motion-graphics video as code from pixels alone, and then edit its own program on request.
 
