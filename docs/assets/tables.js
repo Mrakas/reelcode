@@ -325,7 +325,7 @@ window.TABLES = {
 {
 "name": "Qwen3.8-27B",
 "group": "Open-weight Models",
-"rank": 19,
+"rank": 20,
 "v": [
 25.9,
 16.9,
@@ -348,7 +348,7 @@ window.TABLES = {
 {
 "name": "GLM-5.3-Flash",
 "group": "Open-weight Models",
-"rank": 20,
+"rank": 21,
 "v": [
 24.4,
 15.5,
@@ -442,6 +442,31 @@ window.TABLES = {
 "new": true,
 "note": null,
 "cost": 0.158
+},
+{
+"name": "DeepSeek-V4.1-Flash (Bohrium)",
+"group": "Open-weight Models",
+"rank": 19,
+"v": [
+28.1,
+17.4,
+33.4,
+22.6,
+31.2,
+9.8,
+20.3,
+38.8,
+36.2,
+31.0,
+31.6,
+56.5,
+63.3,
+67.2,
+79.5
+],
+"new": true,
+"note": "deepseek-v4.1-flash-1017 via Bohrium gateway (paper row: official DeepSeek API)",
+"cost": 0.046
 },
 {
 "name": "MiMo-V2.6-Pro",
@@ -725,7 +750,7 @@ window.TABLES = {
 {
 "name": "MiMo-V2.6-Flash",
 "group": "Open-weight Models",
-"rank": 17,
+"rank": 18,
 "v": [
 39.2,
 48.0,
@@ -746,7 +771,7 @@ window.TABLES = {
 {
 "name": "Qwen3.8-27B",
 "group": "Open-weight Models",
-"rank": 18,
+"rank": 19,
 "v": [
 36.9,
 45.3,
@@ -767,7 +792,7 @@ window.TABLES = {
 {
 "name": "HY4-preview",
 "group": "Open-weight Models",
-"rank": 19,
+"rank": 20,
 "v": [
 36.2,
 46.1,
@@ -788,7 +813,7 @@ window.TABLES = {
 {
 "name": "GLM-5.3-Flash",
 "group": "Open-weight Models",
-"rank": 20,
+"rank": 21,
 "v": [
 33.7,
 42.1,
@@ -916,6 +941,29 @@ window.TABLES = {
 "new": true,
 "note": null,
 "cost": 0.099
+},
+{
+"name": "DeepSeek-V4.1-Flash (Bohrium)",
+"group": "Open-weight Models",
+"rank": 17,
+"v": [
+42.1,
+55.9,
+36.8,
+40.8,
+59.1,
+40.6,
+41.1,
+48.8,
+37.9,
+39.8,
+62.2,
+36.2,
+40.4
+],
+"new": true,
+"note": "deepseek-v4.1-flash-1017 via Bohrium gateway (paper row: official DeepSeek API)",
+"cost": 0.022
 },
 {
 "name": "MiMo-V2.6-Pro",
