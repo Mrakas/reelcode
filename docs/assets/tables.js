@@ -141,7 +141,7 @@ window.TABLES = {
 {
 "name": "Claude Haiku 5.5",
 "group": "Closed-source Models (API)",
-"rank": 11,
+"rank": 12,
 "v": [
 42.2,
 34.2,
@@ -164,7 +164,7 @@ window.TABLES = {
 {
 "name": "Gemini 3.8 Flash",
 "group": "Closed-source Models (API)",
-"rank": 12,
+"rank": 13,
 "v": [
 40.1,
 32.3,
@@ -187,7 +187,7 @@ window.TABLES = {
 {
 "name": "GPT-6 Luna",
 "group": "Closed-source Models (API)",
-"rank": 13,
+"rank": 14,
 "v": [
 39.8,
 33.8,
@@ -210,7 +210,7 @@ window.TABLES = {
 {
 "name": "Claude Sonnet 5.5",
 "group": "Closed-source Models (API)",
-"rank": 17,
+"rank": 18,
 "v": [
 32.7,
 23.9,
@@ -256,7 +256,7 @@ window.TABLES = {
 {
 "name": "DeepSeek-V4.1-Flash (1017)",
 "group": "Open-weight Models",
-"rank": 15,
+"rank": 16,
 "v": [
 36.0,
 26.8,
@@ -279,7 +279,7 @@ window.TABLES = {
 {
 "name": "MiMo-V2.6-Flash",
 "group": "Open-weight Models",
-"rank": 16,
+"rank": 17,
 "v": [
 35.3,
 28.2,
@@ -302,7 +302,7 @@ window.TABLES = {
 {
 "name": "HY4-preview",
 "group": "Open-weight Models",
-"rank": 18,
+"rank": 19,
 "v": [
 32.7,
 29.1,
@@ -325,7 +325,7 @@ window.TABLES = {
 {
 "name": "Qwen3.8-27B",
 "group": "Open-weight Models",
-"rank": 19,
+"rank": 20,
 "v": [
 25.9,
 16.9,
@@ -348,7 +348,7 @@ window.TABLES = {
 {
 "name": "GLM-5.3-Flash",
 "group": "Open-weight Models",
-"rank": 20,
+"rank": 21,
 "v": [
 24.4,
 15.5,
@@ -444,9 +444,34 @@ window.TABLES = {
 "cost": 0.158
 },
 {
+"name": "GLM 5.4",
+"group": "Closed-source Models (API)",
+"rank": 11,
+"v": [
+43.3,
+34.5,
+48.4,
+42.5,
+48.4,
+27.4,
+36.0,
+52.1,
+48.7,
+48.7,
+46.7,
+64.1,
+69.2,
+73.5,
+83.9
+],
+"new": true,
+"note": null,
+"cost": null
+},
+{
 "name": "MiMo-V2.6-Pro",
 "group": "Closed-source Models (API)",
-"rank": 14,
+"rank": 15,
 "v": [
 38.0,
 29.5,
@@ -599,7 +624,7 @@ window.TABLES = {
 {
 "name": "GPT-5.6 Sol",
 "group": "Closed-source Models (API)",
-"rank": 9,
+"rank": 10,
 "v": [
 48.7,
 57.9,
@@ -620,7 +645,7 @@ window.TABLES = {
 {
 "name": "Claude Sonnet 5.5",
 "group": "Closed-source Models (API)",
-"rank": 12,
+"rank": 13,
 "v": [
 46.7,
 57.7,
@@ -641,7 +666,7 @@ window.TABLES = {
 {
 "name": "Gemini 3.8 Flash",
 "group": "Closed-source Models (API)",
-"rank": 15,
+"rank": 16,
 "v": [
 44.5,
 52.4,
@@ -662,7 +687,7 @@ window.TABLES = {
 {
 "name": "GPT-6 Luna",
 "group": "Closed-source Models (API)",
-"rank": 16,
+"rank": 17,
 "v": [
 43.5,
 52.1,
@@ -683,7 +708,7 @@ window.TABLES = {
 {
 "name": "DeepSeek-V4.1-Flash (1017)",
 "group": "Open-weight Models",
-"rank": 13,
+"rank": 14,
 "v": [
 45.2,
 54.5,
@@ -704,7 +729,7 @@ window.TABLES = {
 {
 "name": "Kimi-K3.1-Pro",
 "group": "Open-weight Models",
-"rank": 14,
+"rank": 15,
 "v": [
 44.6,
 51.6,
@@ -725,7 +750,7 @@ window.TABLES = {
 {
 "name": "MiMo-V2.6-Flash",
 "group": "Open-weight Models",
-"rank": 17,
+"rank": 18,
 "v": [
 39.2,
 48.0,
@@ -746,7 +771,7 @@ window.TABLES = {
 {
 "name": "Qwen3.8-27B",
 "group": "Open-weight Models",
-"rank": 18,
+"rank": 19,
 "v": [
 36.9,
 45.3,
@@ -767,7 +792,7 @@ window.TABLES = {
 {
 "name": "HY4-preview",
 "group": "Open-weight Models",
-"rank": 19,
+"rank": 20,
 "v": [
 36.2,
 46.1,
@@ -788,7 +813,7 @@ window.TABLES = {
 {
 "name": "GLM-5.3-Flash",
 "group": "Open-weight Models",
-"rank": 20,
+"rank": 21,
 "v": [
 33.7,
 42.1,
@@ -897,7 +922,7 @@ window.TABLES = {
 {
 "name": "HY4",
 "group": "Closed-source Models (API)",
-"rank": 10,
+"rank": 11,
 "v": [
 48.6,
 60.4,
@@ -918,9 +943,32 @@ window.TABLES = {
 "cost": 0.099
 },
 {
+"name": "GLM 5.4",
+"group": "Closed-source Models (API)",
+"rank": 9,
+"v": [
+49.4,
+62.1,
+45.3,
+46.8,
+65.7,
+46.8,
+44.7,
+53.6,
+47.2,
+45.6,
+68.6,
+47.1,
+47.4
+],
+"new": true,
+"note": null,
+"cost": null
+},
+{
 "name": "MiMo-V2.6-Pro",
 "group": "Closed-source Models (API)",
-"rank": 11,
+"rank": 12,
 "v": [
 48.3,
 62.8,
