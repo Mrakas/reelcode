@@ -1,50 +1,159 @@
-# ReelCodeBench
+<h1 align="center">ReelCodeBench</h1>
 
-**Can Frontier LLMs Edit What They Rebuild?**
+<p align="center"><b>ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?</b></p>
 
-[Homepage](https://mrakas.github.io/reelcode) · [Paper (arXiv)](https://arxiv.org/abs/2611.36565) · [Dataset on Hugging Face](https://huggingface.co/datasets/marcuskwan/ReelCodeBench) · [HF paper page](https://huggingface.co/papers/2611.36565) · [Leaderboard](https://mrakas.github.io/reelcode/#leaderboard)
+<p align="center">
+  <a href="https://mrakas.github.io/reelcode">🍎 Project Page</a> ·
+  <a href="https://arxiv.org/abs/2611.36565">📖 Paper</a> ·
+  <a href="https://huggingface.co/papers/2611.36565">🤗 HF Paper</a> ·
+  <a href="https://huggingface.co/datasets/marcuskwan/ReelCodeBench">📊 Dataset</a> ·
+  <a href="#-leaderboard">🏆 Leaderboard</a>
+</p>
 
-ReelCodeBench tests whether a model can rebuild a motion-graphics video as code from pixels alone, and then edit its own program on request.
+<p align="center">
+  <a href="https://arxiv.org/abs/2611.36565"><img src="https://img.shields.io/badge/arXiv-2611.36565-b31b1b.svg" alt="arXiv"></a>
+  <a href="https://huggingface.co/datasets/marcuskwan/ReelCodeBench"><img src="https://img.shields.io/badge/🤗%20Dataset-ReelCodeBench-ffcc4d.svg" alt="Dataset"></a>
+  <a href="https://mrakas.github.io/reelcode"><img src="https://img.shields.io/badge/Project-Page-4b7bec.svg" alt="Project Page"></a>
+</p>
+
+This is the official repository for ReelCodeBench, with the project page, evaluation code, and dataset links. ReelCodeBench tests whether a model can rebuild a motion-graphics video as code from pixels alone, and then edit its own program on request.
+
+<p align="center">
+  <img src="docs/static/images/teaser.webp" alt="ReelCodeBench overview: reconstruct a video as a program, edit the program, and score both with checklist judges" width="100%">
+</p>
+
+## 📊 Leaderboard at a Glance
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/figures/leaderboard-dark.svg">
+    <img src="docs/figures/leaderboard-light.svg" alt="ReelCodeBench leaderboard: reconstruction and editing scores of all evaluated models" width="100%">
+  </picture>
+</p>
+
+Scores follow the paper protocol: two judges (Sol 6.1 and Sonnet 5.5) averaged over 420 clips and 420 edit tasks, with failures counted as 0. See the [full leaderboard](#-leaderboard) for sub-scores, and the [project page](https://mrakas.github.io/reelcode/#leaderboard) for the interactive version.
+
+## 🌟 News
+
+- **[2026-11]** The paper is on [arXiv](https://arxiv.org/abs/2611.36565) and [Hugging Face Papers](https://huggingface.co/papers/2611.36565).
+- **[2026-11]** The [dataset](https://huggingface.co/datasets/marcuskwan/ReelCodeBench) is public on Hugging Face.
+- **[2026-11]** Leaderboard updated with GPT-6.2 Sol, Qwen4 Max, HY4, MiMo-V2.6-Pro, GLM 5.4 and HY4 Flash.
+- **[2026-11]** [Project page](https://mrakas.github.io/reelcode) released.
+
+## 🎬 Overview
 
 - **Reconstruction.** The model sees only a reference video and writes a program (HTML, SVG, Canvas or Three.js) that renders the same video.
 - **Editing.** The model receives a natural-language instruction and edits its own program. Each instruction holds one to three changes, labelled *Where* (spatial), *When* (temporal) or *How* (appearance).
-- **Judging.** Vision-language judges score rendered frames against fixed checklists. Reconstruction uses rubric items plus holistic ratings (S<sub>recon</sub>). Editing uses completion, keep rate and quality (S<sub>edit</sub>).
+- **Judging.** Vision-language judges score rendered frames against fixed checklists. Reconstruction uses rubric items plus holistic ratings: S<sub>recon</sub> = 50·R + 50·H. Editing uses completion, keep rate and quality: S<sub>edit</sub> = 100·√(C·(0.5K + 0.5Q)).
 
-The benchmark has 420 videos, from few-second clips to three-minute explainers, and 844 edit requirements.
+<p align="center">
+  <img src="docs/static/images/pipeline.webp" alt="Benchmark construction and evaluation protocol" width="100%">
+</p>
 
-## News
+### Benchmark at a glance
 
-- **2026-11** Leaderboard updated with GPT-6.2 Sol, Qwen4 Max, HY4, MiMo-V2.6-Pro, GLM 5.4 and HY4 Flash.
-- **2026-11** Homepage and dataset released.
+| | |
+|---|---|
+| Clips | **420** motion-graphics videos, from few-second clips to three-minute explainers |
+| Sources | LottieFiles 162 · YouTube and other video sites 87 · LemoLab 74 · web code / GitHub 60 · X 37 |
+| Edit tasks | **420** (one per clip), with 123 / 170 / 127 tasks holding 1 / 2 / 3 changes |
+| Edit requirements | **844**: Where 301 · When 311 · How 232 |
+| Output formats | HTML, SVG, Canvas, Three.js |
 
-## Quick start
+## 🏆 Leaderboard
 
-> The renderer, solver and evaluation scripts are being added to this repository. This section will be filled in with them.
+Scores are 0–100, averaged over the two judges. Best value in each column is in bold. Diffusion video models edit pixels directly, so they appear only under Editing and are not ranked.
+
+### Reconstruction
+
+| Model | S<sub>recon</sub> | Rubric R | Holistic H |
+|---|---:|---:|---:|
+| **Closed-source Models (API)** | | | |
+| GPT-6 Astra | **70.7** | **72.2** | **69.2** |
+| GPT-6.1 Sol | 69.7 | 71.2 | 68.2 |
+| GPT-6.2 Sol | 66.4 | 67.3 | 65.5 |
+| Claude Opus 5.5 | 63.0 | 61.5 | 64.5 |
+| GPT-6.1 Terra | 59.7 | 57.4 | 61.9 |
+| Gemini 4 Argon | 52.3 | 49.2 | 55.5 |
+| Qwen4 Max | 47.7 | 42.7 | 52.8 |
+| GPT-5.6 Sol | 45.5 | 39.3 | 51.7 |
+| HY4 | 43.5 | 39.1 | 47.9 |
+| GLM 5.4 | 43.3 | 34.5 | 52.1 |
+| Claude Haiku 5.5 | 42.2 | 34.2 | 50.2 |
+| Gemini 3.8 Flash | 40.1 | 32.3 | 47.9 |
+| GPT-6 Luna | 39.8 | 33.8 | 45.8 |
+| MiMo-V2.6-Pro | 38.0 | 29.5 | 46.6 |
+| HY4 Flash | 33.5 | 24.2 | 42.7 |
+| Claude Sonnet 5.5 | 32.7 | 23.9 | 41.5 |
+| **Open-weight Models** | | | |
+| Kimi-K3.1-Pro | 47.1 | 42.4 | 51.7 |
+| DeepSeek-V4.1-Flash (1017) | 36.0 | 26.8 | 45.2 |
+| MiMo-V2.6-Flash | 35.3 | 28.2 | 42.5 |
+| HY4-preview | 32.7 | 29.1 | 36.3 |
+| Qwen3.8-27B | 25.9 | 16.9 | 35.0 |
+| GLM-5.3-Flash | 24.4 | 15.5 | 33.2 |
+
+### Editing
+
+| Model | S<sub>edit</sub> | Completion C | Keep K | Quality Q |
+|---|---:|---:|---:|---:|
+| **Closed-source Models (API)** | | | | |
+| GPT-6.2 Sol | **63.4** | 71.8 | 65.8 | **56.4** |
+| GPT-6 Astra | 61.2 | **72.1** | 60.8 | 52.8 |
+| GPT-6.1 Terra | 59.9 | 70.6 | 59.6 | 53.7 |
+| Claude Opus 5.5 | 59.5 | 70.5 | 58.1 | 54.0 |
+| GPT-6.1 Sol | 58.6 | 68.2 | 60.1 | 51.2 |
+| Gemini 4 Argon | 54.2 | 62.5 | 59.6 | 52.9 |
+| Claude Haiku 5.5 | 52.2 | 63.7 | 52.8 | 49.8 |
+| Qwen4 Max | 52.2 | 64.8 | 48.4 | 46.6 |
+| GLM 5.4 | 49.4 | 62.1 | 45.3 | 46.8 |
+| GPT-5.6 Sol | 48.7 | 57.9 | 53.9 | 47.3 |
+| HY4 | 48.6 | 60.4 | 45.0 | 44.6 |
+| MiMo-V2.6-Pro | 48.3 | 62.8 | 42.1 | 44.6 |
+| Claude Sonnet 5.5 | 46.7 | 57.7 | 52.8 | 46.2 |
+| Gemini 3.8 Flash | 44.5 | 52.4 | 50.5 | 47.2 |
+| HY4 Flash | 43.7 | 56.9 | 38.8 | 41.9 |
+| GPT-6 Luna | 43.5 | 52.1 | 52.9 | 46.1 |
+| **Open-weight Models** | | | | |
+| DeepSeek-V4.1-Flash (1017) | 45.2 | 54.5 | 47.6 | 47.6 |
+| Kimi-K3.1-Pro | 44.6 | 51.6 | 53.0 | 46.4 |
+| MiMo-V2.6-Flash | 39.2 | 48.0 | 44.2 | 42.5 |
+| Qwen3.8-27B | 36.9 | 45.3 | 43.1 | 39.6 |
+| HY4-preview | 36.2 | 46.1 | 31.8 | 32.0 |
+| GLM-5.3-Flash | 33.7 | 42.1 | 43.5 | 36.9 |
+| **Diffusion Video Generation Models** | | | | |
+| MiniMax-H3 | 39.5 | 38.5 | **69.7** | 54.2 |
+| Wan2.1-VACE-1.3B | 15.6 | 17.2 | 48.0 | 27.1 |
+
+The chart and these tables are generated from the homepage data with `python leaderboard/make_chart.py`.
+
+## ✅ Release TODO
+
+- ✅ [arXiv paper released](https://arxiv.org/abs/2611.36565)
+- ✅ [ReelCodeBench dataset released](https://huggingface.co/datasets/marcuskwan/ReelCodeBench)
+- ✅ [Project page and leaderboard](https://mrakas.github.io/reelcode)
+- ☐ Evaluation code: renderer, solvers, judges and scoring
+
+## 🚀 Quick Start
 
 ```bash
-# 1. Get the data
+# Get the data
 huggingface-cli download marcuskwan/ReelCodeBench --repo-type dataset --local-dir data/
-
-# 2. Reconstruct and edit with your model   (coming soon)
-# 3. Render and judge                        (coming soon)
 ```
 
-## Repository layout
+The renderer, solver and judge scripts will be added here. The reconstruction, editing and judge prompts are listed in the paper appendix.
+
+## 📁 Repository Layout
 
 ```
-docs/        project homepage (served by GitHub Pages at mrakas.github.io/reelcode)
-# coming soon: renderer, solvers, judges and evaluation scripts
+docs/          project page (GitHub Pages: mrakas.github.io/reelcode)
+docs/figures/  README leaderboard chart
+leaderboard/   chart and table generator
 ```
 
-## Prompts
+## 📝 Citation
 
-The reconstruction, editing and judge prompts are listed in the paper appendix. Plain-text copies will be added to this repository together with the code.
-
-## Leaderboard
-
-The live leaderboard is on the [homepage](https://mrakas.github.io/reelcode/#leaderboard). Scores follow the paper protocol: two judges (Sol 6.1 and Sonnet 5.5) averaged over 420 clips and 420 edit tasks, with failures counted as 0.
-
-## Citation
+If you find this project useful, please cite:
 
 ```bibtex
 @article{kwan2026reelcodebench,
@@ -59,3 +168,7 @@ The live leaderboard is on the [homepage](https://mrakas.github.io/reelcode/#lea
   url     = {https://arxiv.org/abs/2611.36565}
 }
 ```
+
+## 📬 Contact
+
+For questions about ReelCodeBench, please email [marcuskwan2000@gmail.com](mailto:marcuskwan2000@gmail.com).

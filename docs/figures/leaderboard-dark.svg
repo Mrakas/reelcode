@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1204 808" width="1204" height="808" role="img" aria-labelledby="rc-lb-title rc-lb-desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="rc-lb-title">ReelCodeBench leaderboard</title>
+<desc id="rc-lb-desc">Reconstruction: GPT-6 Astra 70.7; GPT-6.1 Sol 69.7; GPT-6.2 Sol 66.4; Claude Opus 5.5 63.0; GPT-6.1 Terra 59.7; Gemini 4 Argon 52.3; Qwen4 Max 47.7; Kimi-K3.1-Pro 47.1; GPT-5.6 Sol 45.5; HY4 43.5; GLM 5.4 43.3; Claude Haiku 5.5 42.2; Gemini 3.8 Flash 40.1; GPT-6 Luna 39.8; MiMo-V2.6-Pro 38.0; DeepSeek-V4.1-Flash (1017) 36.0; MiMo-V2.6-Flash 35.3; HY4 Flash 33.5; Claude Sonnet 5.5 32.7; HY4-preview 32.7; Qwen3.8-27B 25.9; GLM-5.3-Flash 24.4. Editing: GPT-6.2 Sol 63.4; GPT-6 Astra 61.2; GPT-6.1 Terra 59.9; Claude Opus 5.5 59.5; GPT-6.1 Sol 58.6; Gemini 4 Argon 54.2; Claude Haiku 5.5 52.2; Qwen4 Max 52.2; GLM 5.4 49.4; GPT-5.6 Sol 48.7; HY4 48.6; MiMo-V2.6-Pro 48.3; Claude Sonnet 5.5 46.7; DeepSeek-V4.1-Flash (1017) 45.2; Kimi-K3.1-Pro 44.6; Gemini 3.8 Flash 44.5; HY4 Flash 43.7; GPT-6 Luna 43.5; MiniMax-H3 39.5; MiMo-V2.6-Flash 39.2; Qwen3.8-27B 36.9; HY4-preview 36.2; GLM-5.3-Flash 33.7; Wan2.1-VACE-1.3B 15.6.</desc>
+<rect width="1204" height="808" rx="12" fill="#0D1117"/>
+<text x="24" y="40" font-size="26" font-weight="700" fill="#F4F4F5">ReelCodeBench Leaderboard</text>
+<text x="24" y="66" font-size="15" fill="#A1A1AA">Score (0–100), mean of two judges · 420 clips · 420 edit tasks</text>
+<rect x="24" y="84" width="12" height="12" rx="3" fill="#E4E4E7"/>
+<text x="42" y="95" font-size="13" fill="#A1A1AA">GPT</text>
+<rect x="86.8" y="84" width="12" height="12" rx="3" fill="#E8916F"/>
+<text x="104.8" y="95" font-size="13" fill="#A1A1AA">Claude</text>
+<rect x="172.39999999999998" y="84" width="12" height="12" rx="3" fill="#5B9BFF"/>
+<text x="190.39999999999998" y="95" font-size="13" fill="#A1A1AA">Gemini</text>
+<rect x="258.0" y="84" width="12" height="12" rx="3" fill="#9B82F5"/>
+<text x="276.0" y="95" font-size="13" fill="#A1A1AA">Qwen</text>
+<rect x="328.4" y="84" width="12" height="12" rx="3" fill="#ADB5BD"/>
+<text x="346.4" y="95" font-size="13" fill="#A1A1AA">Kimi</text>
+<rect x="398.79999999999995" y="84" width="12" height="12" rx="3" fill="#7D93FF"/>
+<text x="416.79999999999995" y="95" font-size="13" fill="#A1A1AA">DeepSeek</text>
+<rect x="499.59999999999997" y="84" width="12" height="12" rx="3" fill="#3CC6B2"/>
+<text x="517.5999999999999" y="95" font-size="13" fill="#A1A1AA">GLM</text>
+<rect x="562.4" y="84" width="12" height="12" rx="3" fill="#FF8A33"/>
+<text x="580.4" y="95" font-size="13" fill="#A1A1AA">MiMo</text>
+<rect x="632.8" y="84" width="12" height="12" rx="3" fill="#34C77F"/>
+<text x="650.8" y="95" font-size="13" fill="#A1A1AA">HY</text>
+<rect x="688.0" y="84" width="12" height="12" rx="3" fill="#6E7681"/>
+<text x="706.0" y="95" font-size="13" fill="#A1A1AA">Video diffusion (pixel editing)</text>
+<text x="24" y="136" font-size="16" font-weight="700" fill="#F4F4F5">Reconstruction <tspan font-weight="400" fill="#A1A1AA">S</tspan><tspan font-size="11" dy="4" fill="#A1A1AA">recon</tspan></text>
+<line x1="234.0" y1="144" x2="234.0" y2="768" stroke="#30363D" stroke-width="1"/>
+<text x="234.0" y="786" font-size="12" text-anchor="middle" fill="#A1A1AA">0</text>
+<line x1="309.0" y1="144" x2="309.0" y2="768" stroke="#30363D" stroke-width="1"/>
+<text x="309.0" y="786" font-size="12" text-anchor="middle" fill="#A1A1AA">20</text>
+<line x1="384.0" y1="144" x2="384.0" y2="768" stroke="#30363D" stroke-width="1"/>
+<text x="384.0" y="786" font-size="12" text-anchor="middle" fill="#A1A1AA">40</text>
+<line x1="459.0" y1="144" x2="459.0" y2="768" stroke="#30363D" stroke-width="1"/>
+<text x="459.0" y="786" font-size="12" text-anchor="middle" fill="#A1A1AA">60</text>
+<line x1="534.0" y1="144" x2="534.0" y2="768" stroke="#30363D" stroke-width="1"/>
+<text x="534.0" y="786" font-size="12" text-anchor="middle" fill="#A1A1AA">80</text>
+<text x="224" y="162.0" font-size="14" text-anchor="end" fill="#F4F4F5">GPT-6 Astra</text>
+<rect x="234" y="149.0" width="265.1" height="16" rx="3" fill="#E4E4E7"/>
+<text x="505.1" y="162.0" font-size="13" font-weight="600" fill="#F4F4F5">70.7</text>
+<text x="224" y="188.0" font-size="14" text-anchor="end" fill="#F4F4F5">GPT-6.1 Sol</text>
+<rect x="234" y="175.0" width="261.4" height="16" rx="3" fill="#E4E4E7"/>
+<text x="501.4" y="188.0" font-size="13" font-weight="600" fill="#F4F4F5">69.7</text>
+<text x="224" y="214.0" font-size="14" text-anchor="end" fill="#F4F4F5">GPT-6.2 Sol</text>
+<rect x="234" y="201.0" width="249.0" height="16" rx="3" fill="#E4E4E7"/>
+<text x="489.0" y="214.0" font-size="13" font-weight="600" fill="#F4F4F5">66.4</text>
+<text x="224" y="240.0" font-size="14" text-anchor="end" fill="#F4F4F5">Claude Opus 5.5</text>
+<rect x="234" y="227.0" width="236.2" height="16" rx="3" fill="#E8916F"/>
+<text x="476.2" y="240.0" font-size="13" font-weight="600" fill="#F4F4F5">63.0</text>
+<text x="224" y="266.0" font-size="14" text-anchor="end" fill="#F4F4F5">GPT-6.1 Terra</text>
+<rect x="234" y="253.0" width="223.9" height="16" rx="3" fill="#E4E4E7"/>
+<text x="463.9" y="266.0" font-size="13" font-weight="600" fill="#F4F4F5">59.7</text>
+<text x="224" y="292.0" font-size="14" text-anchor="end" fill="#F4F4F5">Gemini 4 Argon</text>
+<rect x="234" y="279.0" width="196.1" height="16" rx="3" fill="#5B9BFF"/>
+<text x="436.1" y="292.0" font-size="13" font-weight="600" fill="#F4F4F5">52.3</text>
+<text x="224" y="318.0" font-size="14" text-anchor="end" fill="#F4F4F5">Qwen4 Max</text>
+<rect x="234" y="305.0" width="178.9" height="16" rx="3" fill="#9B82F5"/>
+<text x="418.9" y="318.0" font-size="13" font-weight="600" fill="#F4F4F5">47.7</text>
+<text x="224" y="344.0" font-size="14" text-anchor="end" fill="#F4F4F5">Kimi-K3.1-Pro</text>
+<rect x="234" y="331.0" width="176.6" height="16" rx="3" fill="#ADB5BD"/>
+<text x="416.6" y="344.0" font-size="13" font-weight="600" fill="#F4F4F5">47.1</text>
+<text x="224" y="370.0" font-size="14" text-anchor="end" fill="#F4F4F5">GPT-5.6 Sol</text>
+<rect x="234" y="357.0" width="170.6" height="16" rx="3" fill="#E4E4E7"/>
+<text x="410.6" y="370.0" font-size="13" font-weight="600" fill="#F4F4F5">45.5</text>
+<text x="224" y="396.0" font-size="14" text-anchor="end" fill="#F4F4F5">HY4</text>
+<rect x="234" y="383.0" width="163.1" height="16" rx="3" fill="#34C77F"/>
+<text x="403.1" y="396.0" font-size="13" font-weight="600" fill="#F4F4F5">43.5</text>
+<text x="224" y="422.0" font-size="14" text-anchor="end" fill="#F4F4F5">GLM 5.4</text>
+<rect x="234" y="409.0" width="162.4" height="16" rx="3" fill="#3CC6B2"/>
+<text x="402.4" y="422.0" font-size="13" font-weight="600" fill="#F4F4F5">43.3</text>
+<text x="224" y="448.0" font-size="14" text-anchor="end" fill="#F4F4F5">Claude Haiku 5.5</text>
+<rect x="234" y="435.0" width="158.3" height="16" rx="3" fill="#E8916F"/>
+<text x="398.2" y="448.0" font-size="13" font-weight="600" fill="#F4F4F5">42.2</text>
+<text x="224" y="474.0" font-size="14" text-anchor="end" fill="#F4F4F5">Gemini 3.8 Flash</text>
+<rect x="234" y="461.0" width="150.4" height="16" rx="3" fill="#5B9BFF"/>
+<text x="390.4" y="474.0" font-size="13" font-weight="600" fill="#F4F4F5">40.1</text>
+<text x="224" y="500.0" font-size="14" text-anchor="end" fill="#F4F4F5">GPT-6 Luna</text>
+<rect x="234" y="487.0" width="149.2" height="16" rx="3" fill="#E4E4E7"/>
+<text x="389.2" y="500.0" font-size="13" font-weight="600" fill="#F4F4F5">39.8</text>
+<text x="224" y="526.0" font-size="14" text-anchor="end" fill="#F4F4F5">MiMo-V2.6-Pro</text>
+<rect x="234" y="513.0" width="142.5" height="16" rx="3" fill="#FF8A33"/>
+<text x="382.5" y="526.0" font-size="13" font-weight="600" fill="#F4F4F5">38.0</text>
+<text x="224" y="552.0" font-size="14" text-anchor="end" fill="#F4F4F5">DeepSeek-V4.1-Flash (1017)</text>
+<rect x="234" y="539.0" width="135.0" height="16" rx="3" fill="#7D93FF"/>
+<text x="375.0" y="552.0" font-size="13" font-weight="600" fill="#F4F4F5">36.0</text>
+<text x="224" y="578.0" font-size="14" text-anchor="end" fill="#F4F4F5">MiMo-V2.6-Flash</text>
+<rect x="234" y="565.0" width="132.4" height="16" rx="3" fill="#FF8A33"/>
+<text x="372.4" y="578.0" font-size="13" font-weight="600" fill="#F4F4F5">35.3</text>
+<text x="224" y="604.0" font-size="14" text-anchor="end" fill="#F4F4F5">HY4 Flash</text>
+<rect x="234" y="591.0" width="125.6" height="16" rx="3" fill="#34C77F"/>
+<text x="365.6" y="604.0" font-size="13" font-weight="600" fill="#F4F4F5">33.5</text>
+<text x="224" y="630.0" font-size="14" text-anchor="end" fill="#F4F4F5">Claude Sonnet 5.5</text>
+<rect x="234" y="617.0" width="122.6" height="16" rx="3" fill="#E8916F"/>
+<text x="362.6" y="630.0" font-size="13" font-weight="600" fill="#F4F4F5">32.7</text>
+<text x="224" y="656.0" font-size="14" text-anchor="end" fill="#F4F4F5">HY4-preview</text>
+<rect x="234" y="643.0" width="122.6" height="16" rx="3" fill="#34C77F"/>
+<text x="362.6" y="656.0" font-size="13" font-weight="600" fill="#F4F4F5">32.7</text>
+<text x="224" y="682.0" font-size="14" text-anchor="end" fill="#F4F4F5">Qwen3.8-27B</text>
+<rect x="234" y="669.0" width="97.1" height="16" rx="3" fill="#9B82F5"/>
+<text x="337.1" y="682.0" font-size="13" font-weight="600" fill="#F4F4F5">25.9</text>
+<text x="224" y="708.0" font-size="14" text-anchor="end" fill="#F4F4F5">GLM-5.3-Flash</text>
+<rect x="234" y="695.0" width="91.5" height="16" rx="3" fill="#3CC6B2"/>
+<text x="331.5" y="708.0" font-size="13" font-weight="600" fill="#F4F4F5">24.4</text>
+<text x="626" y="136" font-size="16" font-weight="700" fill="#F4F4F5">Editing <tspan font-weight="400" fill="#A1A1AA">S</tspan><tspan font-size="11" dy="4" fill="#A1A1AA">edit</tspan></text>
+<line x1="836.0" y1="144" x2="836.0" y2="768" stroke="#30363D" stroke-width="1"/>
+<text x="836.0" y="786" font-size="12" text-anchor="middle" fill="#A1A1AA">0</text>
+<line x1="911.0" y1="144" x2="911.0" y2="768" stroke="#30363D" stroke-width="1"/>
+<text x="911.0" y="786" font-size="12" text-anchor="middle" fill="#A1A1AA">20</text>
+<line x1="986.0" y1="144" x2="986.0" y2="768" stroke="#30363D" stroke-width="1"/>
+<text x="986.0" y="786" font-size="12" text-anchor="middle" fill="#A1A1AA">40</text>
+<line x1="1061.0" y1="144" x2="1061.0" y2="768" stroke="#30363D" stroke-width="1"/>
+<text x="1061.0" y="786" font-size="12" text-anchor="middle" fill="#A1A1AA">60</text>
+<line x1="1136.0" y1="144" x2="1136.0" y2="768" stroke="#30363D" stroke-width="1"/>
+<text x="1136.0" y="786" font-size="12" text-anchor="middle" fill="#A1A1AA">80</text>
+<text x="826" y="162.0" font-size="14" text-anchor="end" fill="#F4F4F5">GPT-6.2 Sol</text>
+<rect x="836" y="149.0" width="237.8" height="16" rx="3" fill="#E4E4E7"/>
+<text x="1079.8" y="162.0" font-size="13" font-weight="600" fill="#F4F4F5">63.4</text>
+<text x="826" y="188.0" font-size="14" text-anchor="end" fill="#F4F4F5">GPT-6 Astra</text>
+<rect x="836" y="175.0" width="229.5" height="16" rx="3" fill="#E4E4E7"/>
+<text x="1071.5" y="188.0" font-size="13" font-weight="600" fill="#F4F4F5">61.2</text>
+<text x="826" y="214.0" font-size="14" text-anchor="end" fill="#F4F4F5">GPT-6.1 Terra</text>
+<rect x="836" y="201.0" width="224.6" height="16" rx="3" fill="#E4E4E7"/>
+<text x="1066.6" y="214.0" font-size="13" font-weight="600" fill="#F4F4F5">59.9</text>
+<text x="826" y="240.0" font-size="14" text-anchor="end" fill="#F4F4F5">Claude Opus 5.5</text>
+<rect x="836" y="227.0" width="223.1" height="16" rx="3" fill="#E8916F"/>
+<text x="1065.1" y="240.0" font-size="13" font-weight="600" fill="#F4F4F5">59.5</text>
+<text x="826" y="266.0" font-size="14" text-anchor="end" fill="#F4F4F5">GPT-6.1 Sol</text>
+<rect x="836" y="253.0" width="219.8" height="16" rx="3" fill="#E4E4E7"/>
+<text x="1061.8" y="266.0" font-size="13" font-weight="600" fill="#F4F4F5">58.6</text>
+<text x="826" y="292.0" font-size="14" text-anchor="end" fill="#F4F4F5">Gemini 4 Argon</text>
+<rect x="836" y="279.0" width="203.2" height="16" rx="3" fill="#5B9BFF"/>
+<text x="1045.2" y="292.0" font-size="13" font-weight="600" fill="#F4F4F5">54.2</text>
+<text x="826" y="318.0" font-size="14" text-anchor="end" fill="#F4F4F5">Claude Haiku 5.5</text>
+<rect x="836" y="305.0" width="195.8" height="16" rx="3" fill="#E8916F"/>
+<text x="1037.8" y="318.0" font-size="13" font-weight="600" fill="#F4F4F5">52.2</text>
+<text x="826" y="344.0" font-size="14" text-anchor="end" fill="#F4F4F5">Qwen4 Max</text>
+<rect x="836" y="331.0" width="195.8" height="16" rx="3" fill="#9B82F5"/>
+<text x="1037.8" y="344.0" font-size="13" font-weight="600" fill="#F4F4F5">52.2</text>
+<text x="826" y="370.0" font-size="14" text-anchor="end" fill="#F4F4F5">GLM 5.4</text>
+<rect x="836" y="357.0" width="185.2" height="16" rx="3" fill="#3CC6B2"/>
+<text x="1027.2" y="370.0" font-size="13" font-weight="600" fill="#F4F4F5">49.4</text>
+<text x="826" y="396.0" font-size="14" text-anchor="end" fill="#F4F4F5">GPT-5.6 Sol</text>
+<rect x="836" y="383.0" width="182.6" height="16" rx="3" fill="#E4E4E7"/>
+<text x="1024.6" y="396.0" font-size="13" font-weight="600" fill="#F4F4F5">48.7</text>
+<text x="826" y="422.0" font-size="14" text-anchor="end" fill="#F4F4F5">HY4</text>
+<rect x="836" y="409.0" width="182.2" height="16" rx="3" fill="#34C77F"/>
+<text x="1024.2" y="422.0" font-size="13" font-weight="600" fill="#F4F4F5">48.6</text>
+<text x="826" y="448.0" font-size="14" text-anchor="end" fill="#F4F4F5">MiMo-V2.6-Pro</text>
+<rect x="836" y="435.0" width="181.1" height="16" rx="3" fill="#FF8A33"/>
+<text x="1023.1" y="448.0" font-size="13" font-weight="600" fill="#F4F4F5">48.3</text>
+<text x="826" y="474.0" font-size="14" text-anchor="end" fill="#F4F4F5">Claude Sonnet 5.5</text>
+<rect x="836" y="461.0" width="175.1" height="16" rx="3" fill="#E8916F"/>
+<text x="1017.1" y="474.0" font-size="13" font-weight="600" fill="#F4F4F5">46.7</text>
+<text x="826" y="500.0" font-size="14" text-anchor="end" fill="#F4F4F5">DeepSeek-V4.1-Flash (1017)</text>
+<rect x="836" y="487.0" width="169.5" height="16" rx="3" fill="#7D93FF"/>
+<text x="1011.5" y="500.0" font-size="13" font-weight="600" fill="#F4F4F5">45.2</text>
+<text x="826" y="526.0" font-size="14" text-anchor="end" fill="#F4F4F5">Kimi-K3.1-Pro</text>
+<rect x="836" y="513.0" width="167.2" height="16" rx="3" fill="#ADB5BD"/>
+<text x="1009.2" y="526.0" font-size="13" font-weight="600" fill="#F4F4F5">44.6</text>
+<text x="826" y="552.0" font-size="14" text-anchor="end" fill="#F4F4F5">Gemini 3.8 Flash</text>
+<rect x="836" y="539.0" width="166.9" height="16" rx="3" fill="#5B9BFF"/>
+<text x="1008.9" y="552.0" font-size="13" font-weight="600" fill="#F4F4F5">44.5</text>
+<text x="826" y="578.0" font-size="14" text-anchor="end" fill="#F4F4F5">HY4 Flash</text>
+<rect x="836" y="565.0" width="163.9" height="16" rx="3" fill="#34C77F"/>
+<text x="1005.9" y="578.0" font-size="13" font-weight="600" fill="#F4F4F5">43.7</text>
+<text x="826" y="604.0" font-size="14" text-anchor="end" fill="#F4F4F5">GPT-6 Luna</text>
+<rect x="836" y="591.0" width="163.1" height="16" rx="3" fill="#E4E4E7"/>
+<text x="1005.1" y="604.0" font-size="13" font-weight="600" fill="#F4F4F5">43.5</text>
+<text x="826" y="630.0" font-size="14" text-anchor="end" fill="#F4F4F5">MiniMax-H3</text>
+<rect x="836" y="617.0" width="148.1" height="16" rx="3" fill="#6E7681"/>
+<text x="990.1" y="630.0" font-size="13" font-weight="600" fill="#F4F4F5">39.5</text>
+<text x="826" y="656.0" font-size="14" text-anchor="end" fill="#F4F4F5">MiMo-V2.6-Flash</text>
+<rect x="836" y="643.0" width="147.0" height="16" rx="3" fill="#FF8A33"/>
+<text x="989.0" y="656.0" font-size="13" font-weight="600" fill="#F4F4F5">39.2</text>
+<text x="826" y="682.0" font-size="14" text-anchor="end" fill="#F4F4F5">Qwen3.8-27B</text>
+<rect x="836" y="669.0" width="138.4" height="16" rx="3" fill="#9B82F5"/>
+<text x="980.4" y="682.0" font-size="13" font-weight="600" fill="#F4F4F5">36.9</text>
+<text x="826" y="708.0" font-size="14" text-anchor="end" fill="#F4F4F5">HY4-preview</text>
+<rect x="836" y="695.0" width="135.8" height="16" rx="3" fill="#34C77F"/>
+<text x="977.8" y="708.0" font-size="13" font-weight="600" fill="#F4F4F5">36.2</text>
+<text x="826" y="734.0" font-size="14" text-anchor="end" fill="#F4F4F5">GLM-5.3-Flash</text>
+<rect x="836" y="721.0" width="126.4" height="16" rx="3" fill="#3CC6B2"/>
+<text x="968.4" y="734.0" font-size="13" font-weight="600" fill="#F4F4F5">33.7</text>
+<text x="826" y="760.0" font-size="14" text-anchor="end" fill="#F4F4F5">Wan2.1-VACE-1.3B</text>
+<rect x="836" y="747.0" width="58.5" height="16" rx="3" fill="#6E7681"/>
+<text x="900.5" y="760.0" font-size="13" font-weight="600" fill="#F4F4F5">15.6</text>
+</svg>
