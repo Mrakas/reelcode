@@ -510,9 +510,9 @@ window.TABLES = {
 38.2,
 36.1,
 56.1,
-null,
-null,
-null
+65.1,
+67.4,
+78.3
 ],
 "new": true,
 "note": null,
