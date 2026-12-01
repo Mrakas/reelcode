@@ -210,7 +210,7 @@ window.TABLES = {
 {
 "name": "Claude Sonnet 5.5",
 "group": "Closed-source Models (API)",
-"rank": 18,
+"rank": 19,
 "v": [
 32.7,
 23.9,
@@ -302,7 +302,7 @@ window.TABLES = {
 {
 "name": "HY4-preview",
 "group": "Open-weight Models",
-"rank": 19,
+"rank": 20,
 "v": [
 32.7,
 29.1,
@@ -325,7 +325,7 @@ window.TABLES = {
 {
 "name": "Qwen3.8-27B",
 "group": "Open-weight Models",
-"rank": 20,
+"rank": 21,
 "v": [
 25.9,
 16.9,
@@ -348,7 +348,7 @@ window.TABLES = {
 {
 "name": "GLM-5.3-Flash",
 "group": "Open-weight Models",
-"rank": 21,
+"rank": 22,
 "v": [
 24.4,
 15.5,
@@ -492,6 +492,31 @@ window.TABLES = {
 "new": true,
 "note": null,
 "cost": 0.046
+},
+{
+"name": "HY4 Flash",
+"group": "Closed-source Models (API)",
+"rank": 18,
+"v": [
+33.5,
+24.2,
+36.8,
+28.0,
+43.8,
+17.9,
+24.5,
+42.7,
+40.4,
+38.2,
+36.1,
+56.1,
+null,
+null,
+null
+],
+"new": true,
+"note": null,
+"cost": null
 }
 ],
 "edit": [
@@ -687,7 +712,7 @@ window.TABLES = {
 {
 "name": "GPT-6 Luna",
 "group": "Closed-source Models (API)",
-"rank": 17,
+"rank": 18,
 "v": [
 43.5,
 52.1,
@@ -750,7 +775,7 @@ window.TABLES = {
 {
 "name": "MiMo-V2.6-Flash",
 "group": "Open-weight Models",
-"rank": 18,
+"rank": 19,
 "v": [
 39.2,
 48.0,
@@ -771,7 +796,7 @@ window.TABLES = {
 {
 "name": "Qwen3.8-27B",
 "group": "Open-weight Models",
-"rank": 19,
+"rank": 20,
 "v": [
 36.9,
 45.3,
@@ -792,7 +817,7 @@ window.TABLES = {
 {
 "name": "HY4-preview",
 "group": "Open-weight Models",
-"rank": 20,
+"rank": 21,
 "v": [
 36.2,
 46.1,
@@ -813,7 +838,7 @@ window.TABLES = {
 {
 "name": "GLM-5.3-Flash",
 "group": "Open-weight Models",
-"rank": 21,
+"rank": 22,
 "v": [
 33.7,
 42.1,
@@ -987,6 +1012,29 @@ window.TABLES = {
 "new": true,
 "note": null,
 "cost": 0.022
+},
+{
+"name": "HY4 Flash",
+"group": "Closed-source Models (API)",
+"rank": 17,
+"v": [
+43.7,
+56.9,
+38.8,
+41.9,
+59.8,
+41.8,
+40.8,
+51.2,
+40.1,
+41.8,
+58.6,
+38.7,
+40.8
+],
+"new": true,
+"note": null,
+"cost": null
 }
 ]
 };

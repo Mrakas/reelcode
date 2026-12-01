@@ -14,7 +14,7 @@ The benchmark has 420 videos, from few-second clips to three-minute explainers, 
 
 ## News
 
-- **2026-11** Leaderboard updated with GPT-6.2 Sol, Qwen4 Max, HY4, MiMo-V2.6-Pro and GLM 5.4.
+- **2026-11** Leaderboard updated with GPT-6.2 Sol, Qwen4 Max, HY4, MiMo-V2.6-Pro, GLM 5.4 and HY4 Flash.
 - **2026-11** Homepage and dataset released.
 
 ## Quick start

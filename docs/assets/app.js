@@ -198,13 +198,13 @@
     rows = rows.filter(function (r) { return lb.group === 'all' || r.group.indexOf(lb.group) === 0; });
     var ncol = sp.cols.length + 1;
     var best = [];
-    for (var k = 0; k < ncol; k++) best[k] = Math.max.apply(null, TABLES[lb.stage].filter(function (r) { return r.rank != null; }).map(function (r) { return r.v[k]; }));
+    for (var k = 0; k < ncol; k++) best[k] = Math.max.apply(null, TABLES[lb.stage].filter(function (r) { return r.rank != null; }).map(function (r) { return r.v[k]; }).filter(function (x) { return x != null; }));
     var h = '<thead><tr class="band"><th></th><th></th><th></th>';
     sp.bands.forEach(function (b) { h += '<th class="b" colspan="' + b[1] + '" style="--bc:' + b[2] + '">' + b[0] + '</th>'; });
     h += '</tr><tr class="cols"><th class="l" data-s="rank">#</th><th class="l">Model</th><th class="l' + (lb.sort === 0 ? ' sorted' : '') + '" data-s="0">' + sp.main + '</th>';
     sp.cols.forEach(function (c, i) { h += '<th data-s="' + (i + 1) + '"' + (lb.sort === i + 1 ? ' class="sorted"' : '') + '>' + c + '</th>'; });
     h += '</tr></thead><tbody>';
-    var sorted = lb.sort === 'rank' ? rows.sort(function (a, b) { return (a.rank || 99) - (b.rank || 99); }) : rows.sort(function (a, b) { return b.v[lb.sort] - a.v[lb.sort]; });
+    var sorted = lb.sort === 'rank' ? rows.sort(function (a, b) { return (a.rank || 99) - (b.rank || 99); }) : rows.sort(function (a, b) { var x = a.v[lb.sort], y = b.v[lb.sort]; return (y == null ? -1e9 : y) - (x == null ? -1e9 : x); });
     var maxMain = Math.max.apply(null, TABLES[lb.stage].map(function (r) { return r.v[0]; }));
     var showGroups = lb.sort === 'rank' && lb.group === 'all';
     var lastG = null;
@@ -214,7 +214,7 @@
       var rk = r.rank == null ? '–' : (r.rank <= 3 ? '<span class="medal m' + r.rank + '">' + r.rank + '</span>' : r.rank);
       h += '<tr><td class="rk">' + rk + '</td><td class="l name"><span class="dot" style="background:' + vcol(r.name) + '"></span>' + esc(r.name) + (r.rank == null ? ' <small style="color:#999;font-weight:400">(diffusion)</small>' : '') + '</td>';
       h += '<td class="l main"><div class="bar"><b>' + r.v[0].toFixed(1) + '</b><i style="width:' + (72 * r.v[0] / maxMain).toFixed(1) + 'px"></i></div></td>';
-      for (var k = 1; k < ncol; k++) h += '<td class="' + (r.rank != null && r.v[k] === best[k] ? 'best' : '') + '">' + r.v[k].toFixed(1) + '</td>';
+      for (var k = 1; k < ncol; k++) h += '<td class="' + (r.rank != null && r.v[k] === best[k] ? 'best' : '') + '">' + (r.v[k] == null ? '–' : r.v[k].toFixed(1)) + '</td>';
       h += '</tr>';
     });
     h += '</tbody>';
