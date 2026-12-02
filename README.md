@@ -172,6 +172,13 @@ If you find this project useful, please cite:
 }
 ```
 
+## 📮 Submit Your Model
+
+To add a model to the ReelCodeBench Leaderboard, email [marcuskwan2000@gmail.com](mailto:marcuskwan2000@gmail.com) with the model name, organization and a link (paper, model card or API docs), plus one of:
+
+- **Model access:** an API endpoint or open weights, and we run the benchmark.
+- **Your outputs:** the generated code for all 420 reconstruction and 420 editing tasks, which we render and score with the same pipeline as the leaderboard.
+
 ## 📬 Contact
 
 For questions about ReelCodeBench, please email [marcuskwan2000@gmail.com](mailto:marcuskwan2000@gmail.com).

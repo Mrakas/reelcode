@@ -333,3 +333,11 @@ h2 { max-width: none; }
 .contact { margin: 8px 0 0; font-size: 14px; color: #c9cbd2; }
 .contact a { color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.35); }
 .contact a:hover { border-bottom-color: #fff; }
+
+.submit-sec { padding: 0 0 80px; margin-top: -40px; }
+.submit-card { margin-top: 0; padding: 20px 24px; background: var(--card); border-left: 3px solid var(--accent); border-radius: 0 12px 12px 0; box-shadow: 0 1px 0 var(--line); color: var(--ink-2); font-size: 15.5px; }
+.submit-card h3 { margin: 0 0 8px; font-size: 18px; color: var(--ink); }
+.submit-card p { margin: 0 0 8px; }
+.submit-card ul { margin: 0; padding-left: 20px; }
+.submit-card li { margin: 4px 0; }
+.submit-card a { color: var(--accent); }
