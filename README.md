@@ -18,10 +18,7 @@
 
 This is the official repository for ReelCodeBench, with the project page, evaluation code, and dataset links. ReelCodeBench tests whether a model can rebuild a motion-graphics video as code from pixels alone, and then edit its own program on request.
 
-<p align="center">
-  <a href="https://mrakas.github.io/reelcode/#video"><img src="docs/static/videos/promo.jpg" alt="Watch the one-minute ReelCodeBench video" width="100%"></a><br>
-  <a href="https://mrakas.github.io/reelcode/#video">▶ Watch the one-minute video</a>
-</p>
+https://github.com/user-attachments/assets/b5083696-615d-4cd9-bbf7-1643d81ea2f6
 
 <p align="center">
   <img src="docs/static/images/teaser.webp" alt="ReelCodeBench overview: reconstruct a video as a program, edit the program, and score both with checklist judges" width="100%">
@@ -36,7 +33,7 @@ This is the official repository for ReelCodeBench, with the project page, evalua
   </picture>
 </p>
 
-Scores follow the paper protocol: two judges (Sol 6.1 and Sonnet 5.5) averaged over 420 clips and 420 edit tasks, with failures counted as 0. See the [full leaderboard](#-leaderboard) for sub-scores, and the [project page](https://mrakas.github.io/reelcode/#leaderboard) for the interactive version.
+Scores follow the paper protocol: two judges (Sol 6.1 and Sonnet 5.5) averaged over 420 clips and 420 edit tasks. See the [full leaderboard](#-leaderboard) for sub-scores, and the [project page](https://mrakas.github.io/reelcode/#leaderboard) for the interactive version.
 
 ## 🌟 News
 
