@@ -19,6 +19,11 @@
 This is the official repository for ReelCodeBench, with the project page, evaluation code, and dataset links. ReelCodeBench tests whether a model can rebuild a motion-graphics video as code from pixels alone, and then edit its own program on request.
 
 <p align="center">
+  <a href="https://mrakas.github.io/reelcode/#video"><img src="docs/static/videos/promo.jpg" alt="Watch the one-minute ReelCodeBench video" width="100%"></a><br>
+  <a href="https://mrakas.github.io/reelcode/#video">▶ Watch the one-minute video</a>
+</p>
+
+<p align="center">
   <img src="docs/static/images/teaser.webp" alt="ReelCodeBench overview: reconstruct a video as a program, edit the program, and score both with checklist judges" width="100%">
 </p>
 
@@ -35,6 +40,7 @@ Scores follow the paper protocol: two judges (Sol 6.1 and Sonnet 5.5) averaged o
 
 ## 🌟 News
 
+- **[2026-12]** A [one-minute video](https://mrakas.github.io/reelcode/#video) introduces the benchmark.
 - **[2026-11]** The paper is on [arXiv](https://arxiv.org/abs/2611.36565) and [Hugging Face Papers](https://huggingface.co/papers/2611.36565).
 - **[2026-11]** The [dataset](https://huggingface.co/datasets/marcuskwan/ReelCodeBench) is public on Hugging Face.
 - **[2026-11]** Leaderboard updated with GPT-6.2 Sol, Qwen4 Max, HY4, MiMo-V2.6-Pro, GLM 5.4 and HY4 Flash.
