@@ -153,7 +153,9 @@
     68.6,
     47.1,
     47.4
-   ]
+   ],
+   "cost_recon": 0.259,
+   "cost_edit": 0.085
   },
   {
    "name": "MiMo-V2.6-Pro",
@@ -229,7 +231,9 @@
     58.6,
     38.7,
     40.8
-   ]
+   ],
+   "cost_recon": 0.01,
+   "cost_edit": 0.006
   }
  ],
  "cost_overrides": {

@@ -278,6 +278,11 @@
     svg += '<path d="' + d + '" fill="none" stroke="' + FC + '" stroke-width="3" stroke-linejoin="round"/>';
     // labels: greedy placement avoiding icons, other labels and the frontier line
     var boxes = [], P = pts.map(function (r) { return { r: r, px: X(r.cost), py: Y(r.v[0]), f: !!onF[r.name] }; });
+    // nudge near-coincident icons apart horizontally so no logo hides another
+    for (var it = 0; it < 4; it++) for (var i1 = 0; i1 < P.length; i1++) for (var i2 = i1 + 1; i2 < P.length; i2++) {
+      var A = P[i1], B = P[i2], ddx = B.px - A.px, ddy = B.py - A.py;
+      if (Math.abs(ddx) < 32 && Math.abs(ddy) < 32) { var push = (32 - Math.abs(ddx)) / 2, sg = ddx >= 0 ? 1 : -1; if (A.f) B.px += 2 * push * sg; else if (B.f) A.px -= 2 * push * sg; else { A.px -= push * sg; B.px += push * sg; } }
+    }
     P.forEach(function (o) { boxes.push([o.px - 17, o.py - 17, o.px + 17, o.py + 17]); });
     for (var q = 1; q < path.length; q++) { var a1 = path[q - 1], a2 = path[q]; boxes.push([Math.min(a1[0], a2[0]) - 2, Math.min(a1[1], a2[1]) - 2, Math.max(a1[0], a2[0]) + 2, Math.max(a1[1], a2[1]) + 2]); }
     var ov = function (b) { var t = 0; boxes.forEach(function (c) { var dx = Math.min(b[2], c[2]) - Math.max(b[0], c[0]), dy = Math.min(b[3], c[3]) - Math.max(b[1], c[1]); if (dx > 0 && dy > 0) t += dx * dy; }); return t; };
@@ -298,12 +303,17 @@
       boxes.push([pick[0], pick[1], pick[0] + w, pick[1] + h]);
       lbl += '<text class="pl' + (o.f ? ' pf' : '') + '" x="' + (pick[2] === 'middle' ? pick[0] + w / 2 : pick[0]).toFixed(1) + '" y="' + (pick[1] + 14).toFixed(1) + '" text-anchor="' + pick[2] + '">' + esc(o.r.name) + '</text>';
     });
+    var anc = '';
+    P.forEach(function (o) {
+      var tx = X(o.r.cost), ty = Y(o.r.v[0]);
+      if (Math.abs(o.px - tx) > 1) anc += '<line x1="' + tx.toFixed(1) + '" y1="' + ty.toFixed(1) + '" x2="' + o.px.toFixed(1) + '" y2="' + o.py.toFixed(1) + '" stroke="#9a948a" stroke-width="1"/><circle cx="' + tx.toFixed(1) + '" cy="' + ty.toFixed(1) + '" r="3" fill="#6b665e"/>';
+    });
     P.forEach(function (o) {
       var s2 = 30;
       svg += '<rect x="' + (o.px - s2 / 2) + '" y="' + (o.py - s2 / 2) + '" width="' + s2 + '" height="' + s2 + '" rx="7" fill="#fff" stroke="' + (o.f ? FC : '#d8d4cc') + '" stroke-width="' + (o.f ? 2.5 : 1) + '"/>';
       svg += '<image href="' + vlogo(o.r.name) + '" x="' + (o.px - 10) + '" y="' + (o.py - 10) + '" width="20" height="20"/>';
     });
-    svg += lbl;
+    svg += anc + lbl;
     svg += '</svg>';
     $('#scatter').innerHTML = svg;
     $('#bar-note').innerHTML = st === 'edit' ? '† Diffusion video editors edit pixels and are not ranked.' : '';

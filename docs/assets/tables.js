@@ -466,7 +466,7 @@ window.TABLES = {
 ],
 "new": true,
 "note": null,
-"cost": null
+"cost": 0.2587
 },
 {
 "name": "MiMo-V2.6-Pro",
@@ -516,7 +516,7 @@ window.TABLES = {
 ],
 "new": true,
 "note": null,
-"cost": null
+"cost": 0.0101
 }
 ],
 "edit": [
@@ -988,7 +988,7 @@ window.TABLES = {
 ],
 "new": true,
 "note": null,
-"cost": null
+"cost": 0.0847
 },
 {
 "name": "MiMo-V2.6-Pro",
@@ -1034,7 +1034,7 @@ window.TABLES = {
 ],
 "new": true,
 "note": null,
-"cost": null
+"cost": 0.0059
 }
 ]
 };
