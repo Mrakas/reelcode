@@ -1,0 +1,7 @@
+torch
+transformers
+huggingface_hub
+scikit-image
+pillow
+numpy
+imageio-ffmpeg

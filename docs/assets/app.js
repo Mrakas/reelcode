@@ -322,11 +322,11 @@
   renderCharts();
 
   /* ---------- bibtex ---------- */
-  $('#copy-bib').onclick = function () {
-    var txt = $('#bibtex').textContent, btn = this;
+  document.querySelectorAll('.bib .copy').forEach(function (b) { b.onclick = function () {
+    var txt = this.parentNode.querySelector('pre').textContent, btn = this;
     var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy'; }, 1500); };
     if (navigator.clipboard) navigator.clipboard.writeText(txt).then(done, function () {}); else { var ta = el('textarea'); ta.value = txt; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch (e) {} ta.remove(); }
-  };
+  }; });
 
   /* ---------- reveal ---------- */
   var rv = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); rv.unobserve(e.target); } }); }, { threshold: 0.08 });

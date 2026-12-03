@@ -27,6 +27,7 @@
     <a href="#benchmark">Benchmark</a>
     <a href="#reconstruction">Reconstruction</a>
     <a href="#editing">Editing</a>
+    <a href="#evaluate">Evaluate</a>
     <a href="#citation">Cite</a>
   </div>
 </nav>
@@ -249,6 +250,21 @@
         <li><b>Your outputs:</b> the generated code for all 420 reconstruction and 420 editing tasks, which we render and score with the same pipeline as the leaderboard.</li>
       </ul>
     </div>
+  </div>
+</section>
+
+<!-- ============ EVALUATE ============ -->
+<section id="evaluate" class="sec alt">
+  <div class="wrap narrow">
+    <p class="kicker">Evaluate</p>
+    <h2>Score your model in two lines.</h2>
+    <p>Put one rendered video per clip in <code>runs/my_model/&lt;clip_id&gt;.mp4</code> and run the objective metrics. The reference frames download from Hugging Face on first use.</p>
+    <div class="bib">
+      <button class="copy">Copy</button>
+<pre>pip install -r eval/objective/requirements.txt
+python eval/objective/objective_metrics.py --pred runs/my_model</pre>
+    </div>
+    <p>Each clip is compared on up to 16 frame pairs at the same timestamps: SSIM on 256&nbsp;×&nbsp;256 grayscale frames, and cosine similarity of DINOv2-base and CLIP ViT-L/14 image embeddings, averaged over the 420 clips. <a href="https://github.com/mrakas/reelcode/tree/main/eval/objective">Code and details</a>.</p>
   </div>
 </section>
 

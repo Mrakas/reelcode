@@ -135,6 +135,7 @@ The chart and these tables are generated from the homepage data with `python lea
 - ✅ [arXiv paper released](https://arxiv.org/abs/2611.36565)
 - ✅ [ReelCodeBench dataset released](https://huggingface.co/datasets/marcuskwan/ReelCodeBench)
 - ✅ [Project page and leaderboard](https://mrakas.github.io/reelcode)
+- ✅ Objective metrics (SSIM, DINOv2, CLIP)
 - ☐ Evaluation code: renderer, solvers, judges and scoring
 
 ## 🚀 Quick Start
@@ -146,10 +147,22 @@ huggingface-cli download marcuskwan/ReelCodeBench --repo-type dataset --local-di
 
 The renderer, solver and judge scripts will be added here. The reconstruction, editing and judge prompts are listed in the paper appendix.
 
+### Objective metrics (SSIM, DINOv2, CLIP)
+
+Score your own reconstructions in two lines. Put one rendered video per clip in `runs/my_model/<clip_id>.mp4`, then:
+
+```bash
+pip install -r eval/objective/requirements.txt
+python eval/objective/objective_metrics.py --pred runs/my_model
+```
+
+The reference frames download automatically from Hugging Face. Each clip is compared on up to 16 frame pairs taken at the same timestamps in the reference and the render: SSIM on 256 × 256 grayscale frames, and cosine similarity of `facebook/dinov2-base` CLS and `openai/clip-vit-large-patch14` image embeddings, averaged over the 420 clips (× 100). Details in [eval/objective/README.md](eval/objective/README.md).
+
 ## 📁 Repository Layout
 
 ```
 docs/          project page (GitHub Pages: mrakas.github.io/reelcode)
+eval/objective/ SSIM, DINOv2 and CLIP reconstruction metrics
 docs/figures/  README leaderboard chart
 leaderboard/   chart and table generator
 ```
